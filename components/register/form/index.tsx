@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import React, { useState, useEffect, useRef } from "react";
 import { submitEnquiry } from "@/lib/submit-enquiry";
 import { useForm } from "react-hook-form";
@@ -518,6 +519,10 @@ const RegistrationForm = () => {
                   </div>
                 </div>
               </div>
+
+              <p className="mb-4 text-center text-sm leading-6 text-gray-600">
+                Read our <Link href="/privacy-policy" className="font-medium text-indigo-700 underline">privacy policy</Link> to see how we use your registration details.
+              </p>
 
               <div className="flex justify-center">
                 <motion.button

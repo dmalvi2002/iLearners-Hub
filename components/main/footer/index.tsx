@@ -15,6 +15,7 @@ const Footer = () => {
     { label: "Gallery", href: "/gallery" },
     { label: "About", href: "/about" },
     { label: "Register", href: "/register" },
+    { label: "Privacy policy", href: "/privacy-policy" },
   ];
 
   const resourceLinks = [

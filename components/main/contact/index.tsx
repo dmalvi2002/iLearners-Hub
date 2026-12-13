@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import React, { useState, useEffect, useRef } from "react";
 import { motion } from "framer-motion";
 import { submitEnquiry } from "@/lib/submit-enquiry";
@@ -353,6 +354,9 @@ const ContactSection: React.FC = () => {
                       <p className="mt-1 text-red-300 text-xs">{emailError}</p>
                     )}
                   </div>{" "}
+                  <p className="mb-3 text-sm leading-5 text-white">
+                    Read our <Link href="/privacy-policy" className="font-semibold underline">privacy policy</Link> to see how we use your subscription details.
+                  </p>
                   <button
                     type="submit"
                     disabled={isSubmitting}
